@@ -5,9 +5,10 @@ import { Toolbar } from "./components/Toolbar";
 import { ExportBar } from "./components/ExportBar";
 import { usePdfState } from "./core/state";
 import "./styles.css";
+import { Intro } from "./components/Intro";
 
 export default function App() {
-  const { loadFiles, rotateSelected, deleteSelected, selectAll } = usePdfState();
+  const { loadFiles, rotateSelected, deleteSelected, selectAll, pages } = usePdfState();
 
   // keyboard shortcuts
   useEffect(() => {
@@ -33,6 +34,7 @@ export default function App() {
         <h1>PDF Tools Lite</h1>
       </header>
       <Toolbar />
+      {pages.length === 0 && <Intro />}
       <Dropzone onFiles={loadFiles} />
       <PageGrid />
       <ExportBar />

@@ -26,6 +26,13 @@ button.danger { border-color: var(--danger); color: #ffd6d6; }
 .dropzone { margin: 12px 16px; padding: 18px; border: 2px dashed var(--border); border-radius: 10px; color: var(--muted); text-align: center; cursor: pointer; background: #0f141b; }
 .dropzone.hover { border-color: var(--accent); color: var(--fg); }
 
+.intro { margin: 12px 16px; padding: 14px; background: var(--card); border: 1px solid var(--border); border-radius: 10px; display: flex; flex-wrap: wrap; gap: 10px; align-items: center; justify-content: space-between; }
+.intro-steps { display: flex; gap: 14px; color: var(--fg); font-size: 14px; flex-wrap: wrap; }
+.intro-steps .step { display: flex; gap: 6px; align-items: center; background: #131821; padding: 6px 10px; border-radius: 8px; border: 1px solid var(--border); }
+.intro-steps .step .n { width: 18px; height: 18px; display: inline-flex; align-items: center; justify-content: center; background: var(--accent); color: #02121f; font-weight: 700; border-radius: 999px; font-size: 12px; }
+.intro-actions { display: flex; gap: 12px; align-items: center; }
+.intro .shortcuts { display: flex; gap: 10px; color: var(--muted); font-size: 12px; flex-wrap: wrap; }
+
 .grid-wrap { flex: 1; overflow: auto; padding: 12px 16px 80px; }
 .page-grid { display: grid; grid-auto-rows: auto; gap: 10px; }
 .thumb { background: var(--card); border: 1px solid var(--border); border-radius: 8px; padding: 8px; position: relative; }
@@ -35,4 +42,3 @@ button.danger { border-color: var(--danger); color: #ffd6d6; }
 .thumb-meta { position: absolute; left: 8px; bottom: 8px; font-size: 12px; color: var(--muted); background: rgba(0,0,0,0.3); padding: 2px 6px; border-radius: 4px; }
 
 .exportbar { position: fixed; bottom: 12px; right: 16px; display: flex; gap: 8px; padding: 8px; background: var(--card); border: 1px solid var(--border); border-radius: 8px; }
-

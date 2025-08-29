@@ -39,8 +39,7 @@ export function Dropzone({ onFiles }: Props) {
       onClick={() => inputRef.current?.click()}
     >
       <input ref={inputRef} type="file" accept="application/pdf" multiple style={{ display: "none" }} onChange={onSelect} />
-      <p>PDFをドラッグ&ドロップ、またはクリックして選択</p>
+      <p>PDFをドラッグ&ドロップ（複数OK）／クリックで選択</p>
     </div>
   );
 }
-
